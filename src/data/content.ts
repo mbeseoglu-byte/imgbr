@@ -33,13 +33,6 @@ export interface PracticePillar {
   bullets: string[];
 }
 
-export interface TestimonialItem {
-  id: string;
-  author: string;
-  visaType: string;
-  quote: string;
-}
-
 export interface ProcessStep {
   number: string;
   title: string;
@@ -52,15 +45,12 @@ export interface SiteContent {
     description: string;
   };
   brand: {
-    name: string;
-    tagline: string;
     email: string;
   };
   nav: {
     about: string;
     services: string;
     process: string;
-    testimonials: string;
     contact: string;
     consultationCta: string;
     openMenu: string;
@@ -74,9 +64,7 @@ export interface SiteContent {
     subtitle: string;
     emailPlaceholder: string;
     ctaButton: string;
-    directNote: string;
     imageAlt: string;
-    scopeBar: string[];
     exploreRoutesCta: string;
   };
   about: {
@@ -114,17 +102,6 @@ export interface SiteContent {
     relocationPillars: PracticePillar[];
     requestSupport: string;
   };
-  testimonials: {
-    eyebrow: string;
-    title: string;
-    subtitle: string;
-    leaveReviewCta: string;
-    verifiedTag: string;
-    pendingNotice: string;
-    prevLabel: string;
-    nextLabel: string;
-    items: TestimonialItem[];
-  };
   consultationSection: {
     eyebrow: string;
     title: string;
@@ -160,26 +137,6 @@ export interface SiteContent {
     selectedRoutePrefix: string;
     closeLabel: string;
     submitButton: string;
-  };
-  reviewModal: {
-    eyebrow: string;
-    title: string;
-    subtitle: string;
-    ratingLabel: string;
-    ratingScale: [string, string];
-    nameLabel: string;
-    namePlaceholder: string;
-    emailLabel: string;
-    emailPlaceholder: string;
-    visaLabel: string;
-    visaPlaceholder: string;
-    reviewLabel: string;
-    reviewPlaceholder: string;
-    submitButton: string;
-    closeLabel: string;
-    requiredError: string;
-    successTitle: string;
-    successBody: string;
     doneButton: string;
   };
   homeOffice: {
@@ -224,15 +181,12 @@ export const SITE_CONTENT: Record<Language, SiteContent> = {
         'Comprehensive UK visa, immigration, and relocation support. Personalised strategy from initial application to settlement and British citizenship.',
     },
     brand: {
-      name: 'ImmiGreatBritain',
-      tagline: 'UK Visas · Immigration · Relocation',
       email: 'info@imgbr.co.uk',
     },
     nav: {
       about: 'About',
       services: 'Services',
       process: 'Process',
-      testimonials: 'Testimonials',
       contact: 'Contact',
       consultationCta: 'Consultation',
       openMenu: 'Open navigation menu',
@@ -247,9 +201,7 @@ export const SITE_CONTENT: Record<Language, SiteContent> = {
         'Comprehensive legal support at all stages of immigration to the UK — from obtaining and extending visas to applying for permanent residence and citizenship.',
       emailPlaceholder: 'name@example.com',
       ctaButton: 'Request Consultation',
-      directNote: 'Direct enquiries via info@imgbr.co.uk.',
       imageAlt: 'Editorial illustration of a UK passport, approval seal, flight route, and London skyline',
-      scopeBar: ['Visas', 'Immigration', 'Relocation'],
       exploreRoutesCta: 'Explore UK visa routes',
     },
     about: {
@@ -473,52 +425,6 @@ export const SITE_CONTENT: Record<Language, SiteContent> = {
       ],
       requestSupport: 'Request Support',
     },
-    testimonials: {
-      eyebrow: 'Client Perspectives',
-      title: 'Testimonials',
-      subtitle: 'Feedback shared by clients across Skilled Worker, Partner, Spouse, and Parent visa matters.',
-      leaveReviewCta: 'Leave a review',
-      verifiedTag: 'Client Review',
-      pendingNotice: 'Thank you — your review has been recorded and queued for publication.',
-      prevLabel: 'Previous testimonial',
-      nextLabel: 'Next testimonial',
-      items: [
-        {
-          id: 'graeme',
-          author: 'Graeme',
-          visaType: 'Partner visa',
-          quote:
-            'Daria helped write, organise and proof all required documentation for my fiancee’s UK visa application. She maintained a patient and professional attitude, plus answered my queries quickly and effectively which put my mind at ease. I can’t recommend her enough.',
-        },
-        {
-          id: 'dan',
-          author: 'Dan',
-          visaType: 'Skilled Worker visa',
-          quote:
-            'Just wanted to say you have made this whole process so easy and been so efficient, I will be recommending you to other clients as you’ve done an amazing job.',
-        },
-        {
-          id: 'julia',
-          author: 'Julia',
-          visaType: 'Parent visa',
-          quote:
-            'Thank you so much for sorting out my visa so quickly. You made my life much easier. It’s a pleasure to work with someone highly professional and who knows what they are doing. I will definitely recommend you to everyone.',
-        },
-        {
-          id: 'ferenc',
-          author: 'Ferenc',
-          visaType: 'Partner visa',
-          quote: 'Dasha, thank you very much for your assistance with the application! Wishing you all the best.',
-        },
-        {
-          id: 'evelin',
-          author: 'Evelin',
-          visaType: 'Spouse visa',
-          quote:
-            'Hi Dasha, we are very happy to read the good news!!! :) Thank you for all the help you have provided us during the whole process.',
-        },
-      ],
-    },
     consultationSection: {
       eyebrow: 'Private Consultation',
       title: 'Sign up for a consultation',
@@ -560,26 +466,6 @@ export const SITE_CONTENT: Record<Language, SiteContent> = {
       selectedRoutePrefix: 'Selected route:',
       closeLabel: 'Close consultation dialog',
       submitButton: 'Submit Request',
-    },
-    reviewModal: {
-      eyebrow: 'Client Feedback',
-      title: 'Leave a review',
-      subtitle: 'Share your experience working with ImmiGreatBritain on your visa or relocation.',
-      ratingLabel: 'Overall experience',
-      ratingScale: ['Needs improvement', 'Excellent'],
-      nameLabel: 'Your Name',
-      namePlaceholder: 'First name or initials',
-      emailLabel: 'Email Address',
-      emailPlaceholder: 'name@example.com',
-      visaLabel: 'Visa or Service Type',
-      visaPlaceholder: 'e.g. Skilled Worker visa, Partner visa',
-      reviewLabel: 'Your Review',
-      reviewPlaceholder: 'Tell us how our team supported your application or move…',
-      submitButton: 'Submit Review',
-      closeLabel: 'Close review dialog',
-      requiredError: 'Please select a rating and fill in your name, email, and review.',
-      successTitle: 'Thank you for your feedback',
-      successBody: 'Your review has been submitted. We appreciate you taking the time to share your experience.',
       doneButton: 'Close',
     },
     homeOffice: {
@@ -667,15 +553,12 @@ export const SITE_CONTENT: Record<Language, SiteContent> = {
         'Комплексная юридическая поддержка на всех этапах иммиграции в Великобританию — от получения визы до подачи на ПМЖ и гражданство.',
     },
     brand: {
-      name: 'ImmiGreatBritain',
-      tagline: 'Визы · Иммиграция · Переезд в Великобританию',
       email: 'info@imgbr.co.uk',
     },
     nav: {
       about: 'О компании',
       services: 'Услуги',
       process: 'Этапы работы',
-      testimonials: 'Отзывы',
       contact: 'Контакты',
       consultationCta: 'Консультация',
       openMenu: 'Открыть меню навигации',
@@ -690,9 +573,7 @@ export const SITE_CONTENT: Record<Language, SiteContent> = {
         'Комплексная юридическая поддержка на всех этапах иммиграции в Великобританию — от получения визы и её продления до подачи на ПМЖ и гражданство.',
       emailPlaceholder: 'name@example.com',
       ctaButton: 'Оставить заявку',
-      directNote: 'Прямая связь: info@imgbr.co.uk.',
       imageAlt: 'Иллюстрация с паспортом, визовой отметкой, маршрутом перелёта и силуэтом Лондона',
-      scopeBar: ['Визы', 'Иммиграция', 'Релокация'],
       exploreRoutesCta: 'Смотреть все визы',
     },
     about: {
@@ -922,39 +803,6 @@ export const SITE_CONTENT: Record<Language, SiteContent> = {
       ],
       requestSupport: 'Оставить заявку',
     },
-    testimonials: {
-      eyebrow: 'Опыт клиентов',
-      title: 'Отзывы',
-      subtitle: 'Впечатления клиентов, прошедших путь получения рабочих, партнёрских и семейных виз.',
-      leaveReviewCta: 'Оставить отзыв',
-      verifiedTag: 'Отзыв клиента',
-      pendingNotice: 'Спасибо! Ваш отзыв сохранён и передан на публикацию.',
-      prevLabel: 'Предыдущий отзыв',
-      nextLabel: 'Следующий отзыв',
-      items: [
-        {
-          id: 'graeme-ru',
-          author: 'Грэм',
-          visaType: 'Виза партнера',
-          quote:
-            'Дарья помогла подготовить все необходимые документы для визы моей невесты в Великобританию. Она была очень терпелива и профессиональна, быстро отвечала на мои вопросы, что значительно улучшило весь процесс.',
-        },
-        {
-          id: 'dan-ru',
-          author: 'Дэн',
-          visaType: 'Рабочая виза',
-          quote:
-            'Просто хотел сказать, что вы сделали весь процесс таким легким и были настолько быстрыми, что я буду рекомендовать вас другим клиентам, так как вы проделали потрясающую работу.',
-        },
-        {
-          id: 'julia-ru',
-          author: 'Юлия',
-          visaType: 'Виза для родителей',
-          quote:
-            'Большое спасибо за то, что так быстро оформили мою визу. Вы значительно облегчили мне жизнь. Приятно работать с таким профессиональным человеком, который знает, что делает. Я обязательно буду вас всем рекомендовать.',
-        },
-      ],
-    },
     consultationSection: {
       eyebrow: 'Консультация',
       title: 'Оставить заявку',
@@ -995,26 +843,6 @@ export const SITE_CONTENT: Record<Language, SiteContent> = {
       selectedRoutePrefix: 'Выбранное направление:',
       closeLabel: 'Закрыть окно заявки',
       submitButton: 'Оставить заявку',
-    },
-    reviewModal: {
-      eyebrow: 'Обратная связь',
-      title: 'Оставить отзыв о нашей работе',
-      subtitle: 'Поделитесь впечатлением о сотрудничестве с ImmiGreatBritain.',
-      ratingLabel: 'Общая оценка',
-      ratingScale: ['Плохо', 'Отлично'],
-      nameLabel: 'Ваше имя',
-      namePlaceholder: 'Имя',
-      emailLabel: 'Почта',
-      emailPlaceholder: 'name@example.com',
-      visaLabel: 'Тип визы или услуги',
-      visaPlaceholder: 'Например: Рабочая виза, Виза партнера',
-      reviewLabel: 'Текст отзыва',
-      reviewPlaceholder: 'Напишите отзыв',
-      submitButton: 'Отправить отзыв',
-      closeLabel: 'Закрыть окно отзыва',
-      requiredError: 'Пожалуйста, выберите оценку и заполните имя, почту и текст отзыва.',
-      successTitle: 'Спасибо за ваш отзыв',
-      successBody: 'Мы получили ваш отзыв и благодарим за уделённое время.',
       doneButton: 'Закрыть',
     },
     homeOffice: {

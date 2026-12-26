@@ -149,7 +149,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({
                   onClick={onClose}
                   className="mt-6 px-6 py-2.5 rounded-full bg-[#0A1329] dark:bg-[#3B5BDB] text-white text-[13.5px] font-semibold hover:bg-[#2B46B0] dark:hover:bg-[#4C6EF5] transition-colors cursor-pointer"
                 >
-                  {content.reviewModal.doneButton}
+                  {content.consultationModal.doneButton}
                 </button>
               </div>
             ) : (

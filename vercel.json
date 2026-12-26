@@ -1,0 +1,20 @@
+{
+  "redirects": [
+    {
+      "source": "/rus",
+      "destination": "/ru",
+      "permanent": true
+    },
+    {
+      "source": "/rus/",
+      "destination": "/ru",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/((?!assets/|images/|robots\\.txt$|sitemap\\.xml$|favicon\\.svg$).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

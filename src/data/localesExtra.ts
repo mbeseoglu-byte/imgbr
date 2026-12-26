@@ -8,15 +8,12 @@ export const LOCALE_EXTRA: Record<'tr' | 'it' | 'fr', SiteContent> = {
         'İlk vize başvurusundan süresiz oturum (ILR) ve İngiliz vatandaşlığına kadar tüm süreçlerde kişiselleştirilmiş hukuki destek.',
     },
     brand: {
-      name: 'ImmiGreatBritain',
-      tagline: 'Vizeler · Göçmenlik · Birleşik Krallık Yerleşimi',
       email: 'info@imgbr.co.uk',
     },
     nav: {
       about: 'Hakkımızda',
       services: 'Hizmetler',
       process: 'Süreç',
-      testimonials: 'Yorumlar',
       contact: 'İletişim',
       consultationCta: 'Danışmanlık',
       openMenu: 'Navigasyon menüsünü aç',
@@ -31,9 +28,7 @@ export const LOCALE_EXTRA: Record<'tr' | 'it' | 'fr', SiteContent> = {
         'Vize alımı ve uzatılmasından kalıcı oturum (ILR) ve vatandaşlık başvurularına kadar Birleşik Krallık göçmenlik sürecinin her aşamasında kapsamlı hukuki destek.',
       emailPlaceholder: 'ad@ornek.com',
       ctaButton: 'Danışmanlık Alın',
-      directNote: 'Doğrudan iletişim: info@imgbr.co.uk.',
       imageAlt: 'Pasaport, vize onayı, uçuş rotası ve Londra siluetini gösteren editoryal çizim',
-      scopeBar: ['Vizeler', 'Göçmenlik', 'Yerleşim'],
       exploreRoutesCta: 'Birleşik Krallık vize türlerini inceleyin',
     },
     about: {
@@ -257,52 +252,6 @@ export const LOCALE_EXTRA: Record<'tr' | 'it' | 'fr', SiteContent> = {
       ],
       requestSupport: 'Destek Talep Edin',
     },
-    testimonials: {
-      eyebrow: 'Müvekkil Deneyimleri',
-      title: 'Yorumlar',
-      subtitle: 'Skilled Worker, Partner, Eş ve Ebeveyn vizesi süreçlerini tamamlayan müvekkillerimizin görüşleri.',
-      leaveReviewCta: 'Yorum bırakın',
-      verifiedTag: 'Müvekkil Yorumu',
-      pendingNotice: 'Teşekkürler — yorumunuz kaydedildi ve yayınlanmak üzere sıraya alındı.',
-      prevLabel: 'Önceki yorum',
-      nextLabel: 'Sonraki yorum',
-      items: [
-        {
-          id: 'graeme',
-          author: 'Graeme',
-          visaType: 'Partner vizesi',
-          quote:
-            'Daria, nişanlımın Birleşik Krallık vize başvurusu için gereken tüm belgeleri yazmamıza, düzenlememize ve kontrol etmemize yardımcı oldu. Sabırlı ve profesyonel tutumunu korudu, sorularımızı hızla yanıtladı. Kesinlikle tavsiye ederim.',
-        },
-        {
-          id: 'dan',
-          author: 'Dan',
-          visaType: 'Skilled Worker vizesi',
-          quote:
-            'Tüm bu süreci bu kadar kolay ve verimli hale getirdiğiniz için teşekkür etmek istedim; harika bir iş çıkardığınız için sizi diğer müvekkillere de mutlaka önereceğim.',
-        },
-        {
-          id: 'julia',
-          author: 'Julia',
-          visaType: 'Ebeveyn vizesi',
-          quote:
-            'Vizemi bu kadar hızlı çözdüğünüz için çok teşekkür ederim. Hayatımı çok kolaylaştırdınız. İşini gerçekten bilen son derece profesyonel biriyle çalışmak büyük bir keyif.',
-        },
-        {
-          id: 'ferenc',
-          author: 'Ferenc',
-          visaType: 'Partner vizesi',
-          quote: 'Dasha, başvurudaki yardımın için çok teşekkürler! En iyi dileklerimle.',
-        },
-        {
-          id: 'evelin',
-          author: 'Evelin',
-          visaType: 'Eş vizesi',
-          quote:
-            'Merhaba Dasha, güzel haberi okuduğumuz için çok mutluyuz!!! Tüm süreç boyunca sağladığınız destek için teşekkür ederiz.',
-        },
-      ],
-    },
     consultationSection: {
       eyebrow: 'Özel Danışmanlık',
       title: 'Danışmanlık için kayıt olun',
@@ -344,26 +293,6 @@ export const LOCALE_EXTRA: Record<'tr' | 'it' | 'fr', SiteContent> = {
       selectedRoutePrefix: 'Seçilen rota:',
       closeLabel: 'Danışmanlık penceresini kapat',
       submitButton: 'Talebi Gönder',
-    },
-    reviewModal: {
-      eyebrow: 'Müvekkil Geri Bildirimi',
-      title: 'Yorum bırakın',
-      subtitle: 'Vize veya yerleşim sürecinizde ImmiGreatBritain ile çalışırken edindiğiniz deneyimi paylaşın.',
-      ratingLabel: 'Genel değerlendirme',
-      ratingScale: ['Geliştirilmeli', 'Mükemmel'],
-      nameLabel: 'Adınız',
-      namePlaceholder: 'Adınız veya baş harfleriniz',
-      emailLabel: 'E-posta Adresi',
-      emailPlaceholder: 'ad@ornek.com',
-      visaLabel: 'Vize veya Hizmet Türü',
-      visaPlaceholder: 'Örn. Skilled Worker vizesi, Partner vizesi',
-      reviewLabel: 'Yorumunuz',
-      reviewPlaceholder: 'Ekibimizin başvurunuza veya taşınmanıza nasıl destek olduğunu anlatın…',
-      submitButton: 'Yorumu Gönder',
-      closeLabel: 'Yorum penceresini kapat',
-      requiredError: 'Lütfen bir puan seçin ve adınızı, e-postanızı ve yorumunuzu yazın.',
-      successTitle: 'Geri bildiriminiz için teşekkürler',
-      successBody: 'Yorumunuz kaydedildi. Deneyiminizi paylaşmak için zaman ayırdığınız için teşekkür ederiz.',
       doneButton: 'Kapat',
     },
     homeOffice: {
@@ -451,15 +380,12 @@ export const LOCALE_EXTRA: Record<'tr' | 'it' | 'fr', SiteContent> = {
         'Supporto legale completo per visti, immigrazione e trasferimento nel Regno Unito, dalla prima domanda fino al permesso permanente e alla cittadinanza.',
     },
     brand: {
-      name: 'ImmiGreatBritain',
-      tagline: 'Visti · Immigrazione · Trasferimento UK',
       email: 'info@imgbr.co.uk',
     },
     nav: {
       about: 'Chi siamo',
       services: 'Servizi',
       process: 'Metodo',
-      testimonials: 'Recensioni',
       contact: 'Contatti',
       consultationCta: 'Consulenza',
       openMenu: 'Apri menu di navigazione',
@@ -474,9 +400,7 @@ export const LOCALE_EXTRA: Record<'tr' | 'it' | 'fr', SiteContent> = {
         'Assistenza legale completa in ogni fase dell’immigrazione nel Regno Unito — dall’ottenimento e rinnovo dei visti fino al permesso permanente (ILR) e alla cittadinanza.',
       emailPlaceholder: 'nome@esempio.com',
       ctaButton: 'Richiedi Consulenza',
-      directNote: 'Contatto diretto: info@imgbr.co.uk.',
       imageAlt: 'Illustrazione editoriale con passaporto, timbro visto, rotta aerea e skyline di Londra',
-      scopeBar: ['Visti', 'Immigrazione', 'Trasferimento'],
       exploreRoutesCta: 'Esplora i visti per il Regno Unito',
     },
     about: {
@@ -700,52 +624,6 @@ export const LOCALE_EXTRA: Record<'tr' | 'it' | 'fr', SiteContent> = {
       ],
       requestSupport: 'Richiedi Supporto',
     },
-    testimonials: {
-      eyebrow: 'Esperienze dei Clienti',
-      title: 'Recensioni',
-      subtitle: 'Testimonianze di clienti assistiti per visti Skilled Worker, Partner, Coniuge e Genitore.',
-      leaveReviewCta: 'Lascia una recensione',
-      verifiedTag: 'Recensione Cliente',
-      pendingNotice: 'Grazie — la tua recensione è stata registrata e messa in coda per la pubblicazione.',
-      prevLabel: 'Recensione precedente',
-      nextLabel: 'Recensione successiva',
-      items: [
-        {
-          id: 'graeme',
-          author: 'Graeme',
-          visaType: 'Visto Partner',
-          quote:
-            'Daria ci ha aiutato a redigere, organizzare e verificare tutta la documentazione per il visto britannico della mia fidanzata. Paziente, professionale e rapida nel rispondere: la consiglio vivamente.',
-        },
-        {
-          id: 'dan',
-          author: 'Dan',
-          visaType: 'Visto Skilled Worker',
-          quote:
-            'Volevo ringraziarvi per aver reso l’intero processo così semplice ed efficiente; vi consiglierò sicuramente ad altri clienti per lo splendido lavoro svolto.',
-        },
-        {
-          id: 'julia',
-          author: 'Julia',
-          visaType: 'Visto Genitore',
-          quote:
-            'Grazie mille per aver risolto il mio visto così velocemente. Mi avete reso la vita molto più semplice. È un piacere lavorare con professionisti così preparati.',
-        },
-        {
-          id: 'ferenc',
-          author: 'Ferenc',
-          visaType: 'Visto Partner',
-          quote: 'Dasha, grazie mille per il tuo aiuto con la pratica! Ti auguro tutto il meglio.',
-        },
-        {
-          id: 'evelin',
-          author: 'Evelin',
-          visaType: 'Visto Coniuge',
-          quote:
-            'Ciao Dasha, siamo felicissimi di leggere questa splendida notizia!!! Grazie per tutto l’aiuto ricevuto durante l’intero percorso.',
-        },
-      ],
-    },
     consultationSection: {
       eyebrow: 'Consulenza Privata',
       title: 'Prenota una consulenza',
@@ -787,26 +665,6 @@ export const LOCALE_EXTRA: Record<'tr' | 'it' | 'fr', SiteContent> = {
       selectedRoutePrefix: 'Percorso selezionato:',
       closeLabel: 'Chiudi finestra consulenza',
       submitButton: 'Invia Richiesta',
-    },
-    reviewModal: {
-      eyebrow: 'Opinione Cliente',
-      title: 'Lascia una recensione',
-      subtitle: 'Condividi la tua esperienza con ImmiGreatBritain per il tuo visto o trasferimento.',
-      ratingLabel: 'Valutazione complessiva',
-      ratingScale: ['Da migliorare', 'Eccellente'],
-      nameLabel: 'Il tuo Nome',
-      namePlaceholder: 'Nome o iniziali',
-      emailLabel: 'Indirizzo Email',
-      emailPlaceholder: 'nome@esempio.com',
-      visaLabel: 'Tipo di Visto o Servizio',
-      visaPlaceholder: 'Es. Visto Skilled Worker, Visto Partner',
-      reviewLabel: 'La tua Recensione',
-      reviewPlaceholder: 'Racconta come il nostro team ha supportato la tua pratica…',
-      submitButton: 'Invia Recensione',
-      closeLabel: 'Chiudi finestra recensione',
-      requiredError: 'Seleziona un punteggio e compila nome, email e recensione.',
-      successTitle: 'Grazie per la tua recensione',
-      successBody: 'La tua recensione è stata inviata. Apprezziamo il tempo dedicato a condividere la tua esperienza.',
       doneButton: 'Chiudi',
     },
     homeOffice: {
@@ -894,15 +752,12 @@ export const LOCALE_EXTRA: Record<'tr' | 'it' | 'fr', SiteContent> = {
         'Accompagnement juridique complet pour vos visas, votre immigration et votre installation au Royaume-Uni, de la demande initiale à la citoyenneté britannique.',
     },
     brand: {
-      name: 'ImmiGreatBritain',
-      tagline: 'Visas · Immigration · Relocalisation UK',
       email: 'info@imgbr.co.uk',
     },
     nav: {
       about: 'À propos',
       services: 'Services',
       process: 'Processus',
-      testimonials: 'Avis',
       contact: 'Contact',
       consultationCta: 'Consultation',
       openMenu: 'Ouvrir le menu de navigation',
@@ -917,9 +772,7 @@ export const LOCALE_EXTRA: Record<'tr' | 'it' | 'fr', SiteContent> = {
         'Accompagnement juridique complet à chaque étape de votre immigration au Royaume-Uni — de l’obtention et du renouvellement de visa jusqu’à la résidence permanente et la citoyenneté.',
       emailPlaceholder: 'nom@exemple.com',
       ctaButton: 'Demander un Conseil',
-      directNote: 'Contact direct : info@imgbr.co.uk.',
       imageAlt: 'Illustration éditoriale avec passeport, validation de visa, trajet aérien et silhouette de Londres',
-      scopeBar: ['Visas', 'Immigration', 'Relocalisation'],
       exploreRoutesCta: 'Découvrir les visas britanniques',
     },
     about: {
@@ -1143,52 +996,6 @@ export const LOCALE_EXTRA: Record<'tr' | 'it' | 'fr', SiteContent> = {
       ],
       requestSupport: 'Demander un Accompagnement',
     },
-    testimonials: {
-      eyebrow: 'Retours Clients',
-      title: 'Témoignages',
-      subtitle: 'Témoignages de clients accompagnés pour des visas Skilled Worker, Partner, Conjoint et Parent.',
-      leaveReviewCta: 'Laisser un avis',
-      verifiedTag: 'Avis Client',
-      pendingNotice: 'Merci — votre avis a bien été enregistré pour publication.',
-      prevLabel: 'Avis précédent',
-      nextLabel: 'Avis suivant',
-      items: [
-        {
-          id: 'graeme',
-          author: 'Graeme',
-          visaType: 'Visa Partner',
-          quote:
-            'Daria a rédigé, organisé et vérifié toute la documentation requise pour le visa britannique de ma fiancée. Patiente, professionnelle et réactive, elle a su nous rassurer pleinement. Je la recommande sans réserve.',
-        },
-        {
-          id: 'dan',
-          author: 'Dan',
-          visaType: 'Visa Skilled Worker',
-          quote:
-            'Je voulais simplement vous dire que vous avez rendu toute la démarche si simple et efficace que je vous recommanderai à d’autres clients.',
-        },
-        {
-          id: 'julia',
-          author: 'Julia',
-          visaType: 'Visa Parent',
-          quote:
-            'Merci infiniment d’avoir réglé mon visa si rapidement. Vous m’avez grandement facilité la vie. C’est un vrai plaisir de travailler avec une équipe aussi compétente.',
-        },
-        {
-          id: 'ferenc',
-          author: 'Ferenc',
-          visaType: 'Visa Partner',
-          quote: 'Dasha, merci beaucoup pour ton aide précieuse sur le dossier ! Tous mes vœux.',
-        },
-        {
-          id: 'evelin',
-          author: 'Evelin',
-          visaType: 'Visa Conjoint',
-          quote:
-            'Bonjour Dasha, nous sommes ravis de cette excellente nouvelle !!! Merci pour toute votre aide tout au long du processus.',
-        },
-      ],
-    },
     consultationSection: {
       eyebrow: 'Consultation Privée',
       title: 'Planifier une consultation',
@@ -1230,26 +1037,6 @@ export const LOCALE_EXTRA: Record<'tr' | 'it' | 'fr', SiteContent> = {
       selectedRoutePrefix: 'Parcours sélectionné :',
       closeLabel: 'Fermer la fenêtre de consultation',
       submitButton: 'Envoyer la Demande',
-    },
-    reviewModal: {
-      eyebrow: 'Avis Client',
-      title: 'Laisser un avis',
-      subtitle: 'Partagez votre expérience avec ImmiGreatBritain lors de votre visa ou relocalisation.',
-      ratingLabel: 'Évaluation globale',
-      ratingScale: ['À améliorer', 'Excellent'],
-      nameLabel: 'Votre Nom',
-      namePlaceholder: 'Prénom ou initiales',
-      emailLabel: 'Adresse Email',
-      emailPlaceholder: 'nom@exemple.com',
-      visaLabel: 'Type de Visa ou Service',
-      visaPlaceholder: 'Ex. Visa Skilled Worker, Visa Partner',
-      reviewLabel: 'Votre Avis',
-      reviewPlaceholder: 'Expliquez comment notre équipe vous a accompagné…',
-      submitButton: 'Publier l’Avis',
-      closeLabel: 'Fermer la fenêtre d’avis',
-      requiredError: 'Veuillez choisir une note et renseigner votre nom, email et avis.',
-      successTitle: 'Merci pour votre avis',
-      successBody: 'Votre témoignage a bien été enregistré. Nous vous remercions d’avoir partagé votre expérience.',
       doneButton: 'Fermer',
     },
     homeOffice: {
